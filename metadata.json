@@ -1,0 +1,6 @@
+{
+  "name": "Keypop",
+  "description": "Transparent live-streaming overlay that connects directly to chat, detects keywords and combinations, and renders animated kinetic pop-ups with customizable design styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
